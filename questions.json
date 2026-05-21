@@ -1,0 +1,275 @@
+{
+  "heading": "G8_Polygons",
+  "topics": [
+    {
+      "heading": "Polygons",
+      "questions": [
+
+  
+  {
+    "questionNo": 1,
+    "question": [
+      "Select the correct statement about the shapes given below:"
+    ],
+    "options": [
+      "Red shape is a concave polygon",
+      "Yellow shape is a concave polygon",
+      "Both the shapes are concave polygons",
+      "Both the shapes are convex polygons"
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/1.png"
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Ethan wants to choose a polygon with fewer sides than a nonagon but more sides than a hexagon. Which of the following shapes should he pick?"
+    ],
+    "options": [
+      "Pentagon",
+      "Heptagon",
+      "Decagon",
+      "Triangle"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Which polygon has the same number of sides as the number of months in a year?"
+    ],
+    "options": [
+      "Decagon",
+      "Dodecagon",
+      "Nonagon",
+      "Octagon"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Find the angle labelled y in the three-sided polygon below:"
+    ],
+    "options": [
+      "28°",
+      "32°",
+      "54°",
+      "66°"
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/3.png"
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Find the value of x in the given polygon."
+    ],
+    "options": [
+      "72°",
+      "82°",
+      "92°",
+      "102°"
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/4.png"
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "What is the value of pronumeral x in the given irregular polygon?"
+    ],
+    "options": [
+      "110°",
+      "120°",
+      "130°",
+      "135°"
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/5.png"
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Determine the measure of x."
+    ],
+    "options": [
+      "92°",
+      "98°",
+      "102°",
+      "108°"
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/6.png"
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Find out x."
+    ],
+    "options": [
+      "26°",
+      "32°",
+      "42°",
+      "52°"
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/7.png"
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "If the angle p and q have the same measure and the measure of the other 4 angles is 248°, find the value of p."
+    ],
+    "options": [
+      "228°",
+      "236°",
+      "102°",
+      "106°"
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/8.png"
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "A wall clock is designed in the shape of a regular octagon. Find the measure of each interior angle."
+    ],
+    "options": [
+      "125°",
+      "120°",
+      "130°",
+      "135°"
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "A decorative table is made in the shape of a regular decagon. Find the measure of each interior angle."
+    ],
+    "options": [
+      "144°",
+      "120°",
+      "130°",
+      "150°"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "A garden is shaped like a regular nonagon. What is the measure of each interior angle?"
+    ],
+    "options": [
+      "140°",
+      "132°",
+      "135°",
+      "145°"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "A designer is creating a floor pattern shaped like a regular polygon. The total sum of all the interior angles is 720°. What is the shape of the polygon?"
+    ],
+    "options": [
+      "Pentagon",
+      "Hexagon",
+      "Heptagon",
+      "Octagon"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "A glass artist creates a polygon design whose interior angles add up to 1620°. How many sides does the polygon have?"
+    ],
+    "options": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "Find the angle labelled a."
+    ],
+    "options": [
+      "31°",
+      "36°",
+      "41°",
+      "46°"
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/9.png"
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "Find the angle labelled a."
+    ],
+    "options": [
+      "18°",
+      "16°",
+      "14°",
+      "12°"
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/10.png"
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "A picture frame is shaped like an irregular quadrilateral. Three interior angles measure 88°, 92°, and 118°. Find the fourth angle."
+    ],
+    "options": [
+      "62°",
+      "64°",
+      "66°",
+      "68°"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "A decorative pathway is shaped like a pentagon. Four interior angles are 92°, 102°, 88°, and 118°. Find the measure of the fifth angle."
+    ],
+    "options": [
+      "138°",
+      "140°",
+      "145°",
+      "150°"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "Apply the angle relationships shown in the figure and calculate the missing value. Fill in the blank with the correct angle.<br> <img src='./assests/images/question/11.png' width = '25%'> <br> a = ______°"
+    ],
+    "input": [""],
+    "answer": ["75"]
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "Write the value of the missing angle in the blank space.<br> <img src='./assests/images/question/13.png' width = '30%'> <br> a = ______°"
+    ],
+    "input": [""],
+    "answer": ["126"]
+  }
+
+
+]
+
+
+    }
+  ]
+}
